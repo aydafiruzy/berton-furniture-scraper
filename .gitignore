@@ -1,0 +1,6 @@
+*.csv
+chat_history.txt
+Shop _ Page*/
+__pycache__/
+*.pyc
+.DS_Store
